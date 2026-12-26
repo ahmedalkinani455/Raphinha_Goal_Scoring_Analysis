@@ -1,0 +1,140 @@
+league,season,game,team,player,jersey_number,nation,pos,age,min,Performance-Gls,Performance-Ast,Performance-PK,Performance-PKatt,Performance-Sh,Performance-SoT,Performance-CrdY,Performance-CrdR,Performance-Fls,Performance-Fld,Performance-Off,Performance-Crs,Performance-TklW,Performance-Int,Performance-OG,Performance-PKwon,Performance-PKcon,game_id
+ESP-La Liga,2223,2022-08-13 Barcelona-Rayo Vallecano,Barcelona,Raphinha,22,BRA,FW,25-242,59.0,0,0,0,0,4.0,0.0,0,0,1.0,0.0,1.0,7.0,2.0,0.0,0,,,cbe0a303
+ESP-La Liga,2223,2022-08-21 Real Sociedad-Barcelona,Barcelona,Raphinha,22,BRA,"FW,MF",25-250,27.0,0,0,0,0,0.0,0.0,0,0,0.0,1.0,0.0,1.0,1.0,1.0,0,,,9a5e0f15
+ESP-La Liga,2223,2022-08-28 Barcelona-Valladolid,Barcelona,Raphinha,22,BRA,FW,25-257,60.0,0,1,0,0,3.0,1.0,0,0,0.0,0.0,0.0,11.0,0.0,2.0,0,,,4ed9f64b
+ESP-La Liga,2223,2022-09-03 Sevilla-Barcelona,Barcelona,Raphinha,22,BRA,FW,25-263,90.0,1,0,0,0,4.0,1.0,0,0,0.0,1.0,1.0,6.0,0.0,2.0,0,,,7952eab7
+ESP-La Liga,2223,2022-09-10 Cádiz-Barcelona,Barcelona,Raphinha,22,BRA,FW,25-270,71.0,0,0,0,0,5.0,1.0,1,0,1.0,0.0,0.0,0.0,1.0,1.0,0,,,50a0b6b9
+ESP-La Liga,2223,2022-09-17 Barcelona-Elche,Barcelona,Raphinha,22,BRA,"FW,MF",25-277,31.0,0,0,0,0,1.0,0.0,0,0,2.0,0.0,0.0,4.0,1.0,0.0,0,,,edcc3e7a
+ESP-La Liga,2223,2022-10-01 Mallorca-Barcelona,Barcelona,Raphinha,22,BRA,"FW,MF",25-291,24.0,0,0,0,0,0.0,0.0,0,0,0.0,0.0,0.0,1.0,0.0,0.0,0,,,5e73ad1a
+ESP-La Liga,2223,2022-10-09 Barcelona-Celta Vigo,Barcelona,Raphinha,22,BRA,FW,25-299,63.0,0,0,0,0,2.0,1.0,0,0,1.0,2.0,0.0,7.0,2.0,0.0,0,,,a32c09d3
+ESP-La Liga,2223,2022-10-16 Real Madrid-Barcelona,Barcelona,Raphinha,22,BRA,FW,25-306,59.0,0,0,0,0,2.0,1.0,0,0,0.0,0.0,0.0,3.0,0.0,0.0,0,,,c1875f22
+ESP-La Liga,2223,2022-10-20 Barcelona-Villarreal,Barcelona,Raphinha,22,BRA,"FW,MF",25-310,16.0,0,0,0,0,2.0,0.0,0,0,0.0,2.0,0.0,0.0,0.0,0.0,0,,,1fc0e34e
+ESP-La Liga,2223,2022-10-29 Valencia-Barcelona,Barcelona,Raphinha,22,BRA,"FW,MF",25-319,34.0,0,1,0,0,1.0,0.0,0,0,0.0,1.0,0.0,6.0,0.0,1.0,0,,,9abb9c34
+ESP-La Liga,2223,2022-11-05 Barcelona-Almería,Barcelona,Raphinha,22,BRA,"FW,MF",25-326,23.0,0,0,0,0,1.0,0.0,0,0,0.0,1.0,2.0,0.0,0.0,0.0,0,,,b9cc54ac
+ESP-La Liga,2223,2022-11-08 Osasuna-Barcelona,Barcelona,Raphinha,22,BRA,"FW,MF",25-329,13.0,1,0,0,0,1.0,1.0,0,0,0.0,1.0,0.0,0.0,0.0,0.0,0,,,1eecb0cd
+ESP-La Liga,2223,2022-12-31 Barcelona-Espanyol,Barcelona,Raphinha,22,BRA,FW,26-017,61.0,0,0,0,0,4.0,2.0,1,0,0.0,0.0,0.0,6.0,0.0,0.0,0,,,2af3934b
+ESP-La Liga,2223,2023-01-08 Atlético Madrid-Barcelona,Barcelona,Raphinha,22,BRA,"FW,MF",26-025,18.0,0,0,0,0,1.0,0.0,1,0,0.0,1.0,0.0,2.0,0.0,0.0,0,,,3169fc9b
+ESP-La Liga,2223,2023-01-22 Barcelona-Getafe,Barcelona,Raphinha,22,BRA,FW,26-039,61.0,0,1,0,0,0.0,0.0,0,0,1.0,0.0,1.0,8.0,0.0,0.0,0,,,09f83bbc
+ESP-La Liga,2223,2023-01-28 Girona-Barcelona,Barcelona,Raphinha,22,BRA,FW,26-045,87.0,0,0,0,0,1.0,0.0,0,0,0.0,2.0,0.0,8.0,2.0,0.0,0,,,05df662a
+ESP-La Liga,2223,2023-02-01 Real Betis-Barcelona,Barcelona,Raphinha,22,BRA,FW,26-049,79.0,1,0,0,0,3.0,1.0,0,0,2.0,2.0,2.0,5.0,2.0,2.0,0,,,1826e512
+ESP-La Liga,2223,2023-02-05 Barcelona-Sevilla,Barcelona,Raphinha,22,BRA,FW,26-053,83.0,1,1,0,0,4.0,2.0,0,0,0.0,3.0,2.0,8.0,0.0,1.0,0,,,1ccc0d2c
+ESP-La Liga,2223,2023-02-12 Villarreal-Barcelona,Barcelona,Raphinha,22,BRA,FW,26-060,80.0,0,0,0,0,1.0,0.0,1,0,0.0,4.0,1.0,4.0,0.0,1.0,0,,,44e57939
+ESP-La Liga,2223,2023-02-19 Barcelona-Cádiz,Barcelona,Raphinha,22,BRA,"FW,MF",26-067,17.0,0,0,0,0,1.0,0.0,0,0,0.0,1.0,0.0,1.0,0.0,0.0,0,,,c3d1d09b
+ESP-La Liga,2223,2023-02-26 Almería-Barcelona,Barcelona,Raphinha,22,BRA,"FW,MF",26-074,45.0,0,0,0,0,1.0,0.0,1,0,0.0,0.0,0.0,5.0,1.0,0.0,0,,,47134469
+ESP-La Liga,2223,2023-03-05 Barcelona-Valencia,Barcelona,Raphinha,22,BRA,FW,26-081,86.0,1,0,0,0,3.0,1.0,0,0,1.0,1.0,0.0,7.0,1.0,1.0,0,,,3dc648e6
+ESP-La Liga,2223,2023-03-12 Athletic Club-Barcelona,Barcelona,Raphinha,22,BRA,FW,26-088,82.0,1,0,0,0,2.0,1.0,0,0,1.0,1.0,0.0,4.0,0.0,1.0,0,,,11efb749
+ESP-La Liga,2223,2023-03-19 Barcelona-Real Madrid,Barcelona,Raphinha,22,BRA,FW,26-095,82.0,0,0,0,0,5.0,3.0,1,0,1.0,1.0,0.0,12.0,1.0,1.0,0,,,fbf241b4
+ESP-La Liga,2223,2023-04-10 Barcelona-Girona,Barcelona,Raphinha,22,BRA,FW,26-117,74.0,0,0,0,0,3.0,1.0,0,0,1.0,1.0,0.0,11.0,0.0,0.0,0,,,495ec163
+ESP-La Liga,2223,2023-04-16 Getafe-Barcelona,Barcelona,Raphinha,22,BRA,FW,26-123,86.0,0,0,0,0,5.0,1.0,0,0,1.0,2.0,0.0,4.0,0.0,0.0,0,,,acef62b2
+ESP-La Liga,2223,2023-04-23 Barcelona-Atlético Madrid,Barcelona,Raphinha,22,BRA,FW,26-130,89.0,0,1,0,0,2.0,1.0,1,0,3.0,2.0,1.0,3.0,0.0,0.0,0,,,92aae030
+ESP-La Liga,2223,2023-04-26 Rayo Vallecano-Barcelona,Barcelona,Raphinha,22,BRA,FW,26-133,90.0,0,0,0,0,1.0,1.0,1,0,3.0,1.0,1.0,6.0,1.0,0.0,0,,,06840a85
+ESP-La Liga,2223,2023-04-29 Barcelona-Real Betis,Barcelona,Raphinha,22,BRA,FW,26-136,72.0,1,1,0,0,4.0,1.0,0,0,0.0,1.0,1.0,7.0,1.0,1.0,0,,,3da68242
+ESP-La Liga,2223,2023-05-02 Barcelona-Osasuna,Barcelona,Raphinha,22,BRA,AM,26-139,51.0,0,0,0,0,2.0,0.0,0,0,0.0,1.0,0.0,7.0,0.0,0.0,0,,,8bf7a09f
+ESP-La Liga,2223,2023-05-14 Espanyol-Barcelona,Barcelona,Raphinha,22,BRA,FW,26-151,61.0,0,1,0,0,2.0,0.0,0,0,0.0,0.0,1.0,2.0,1.0,0.0,0,,,1c37a941
+ESP-La Liga,2223,2023-05-20 Barcelona-Real Sociedad,Barcelona,Raphinha,22,BRA,FW,26-157,62.0,0,0,0,0,1.0,0.0,0,0,0.0,0.0,0.0,8.0,1.0,0.0,0,,,e0ef2dea
+ESP-La Liga,2223,2023-05-23 Valladolid-Barcelona,Barcelona,Raphinha,22,BRA,FW,26-160,62.0,0,0,0,0,6.0,4.0,0,0,1.0,2.0,0.0,3.0,1.0,0.0,0,,,d3913703
+ESP-La Liga,2223,2023-05-28 Barcelona-Mallorca,Barcelona,Raphinha,22,BRA,"FW,MF",26-165,12.0,0,0,0,0,0.0,0.0,0,0,1.0,0.0,0.0,2.0,0.0,0.0,0,,,bfedb115
+ESP-La Liga,2223,2023-06-04 Celta Vigo-Barcelona,Barcelona,Raphinha,22,BRA,FW,26-172,62.0,0,0,0,0,1.0,0.0,1,0,1.0,2.0,1.0,4.0,0.0,0.0,0,,,93e7ec48
+ESP-La Liga,2324,2023-08-13 Getafe-Barcelona,Barcelona,Raphinha,11,BRA,AM,26-242,41.0,0,0,0,0,2.0,2.0,1,1,1.0,2.0,1.0,3.0,0.0,0.0,0,,,b34ff242
+ESP-La Liga,2324,2023-09-03 Osasuna-Barcelona,Barcelona,Raphinha,11,BRA,"FW,MF",26-263,1.0,0,0,0,0,0.0,0.0,0,0,1.0,0.0,0.0,0.0,0.0,0.0,0,,,de343043
+ESP-La Liga,2324,2023-09-16 Barcelona-Real Betis,Barcelona,Raphinha,11,BRA,"FW,MF",26-276,27.0,1,0,0,0,4.0,2.0,0,0,0.0,0.0,0.0,1.0,0.0,0.0,0,,,91deddae
+ESP-La Liga,2324,2023-09-23 Barcelona-Celta Vigo,Barcelona,Raphinha,11,BRA,"FW,MF",26-283,19.0,0,0,0,0,0.0,0.0,0,0,0.0,0.0,0.0,1.0,0.0,0.0,0,,,027eed9e
+ESP-La Liga,2324,2023-09-26 Mallorca-Barcelona,Barcelona,Raphinha,11,BRA,FW,26-286,90.0,1,1,0,0,3.0,1.0,0,0,0.0,4.0,0.0,2.0,0.0,1.0,0,,,c95852d8
+ESP-La Liga,2324,2023-09-29 Barcelona-Sevilla,Barcelona,Raphinha,11,BRA,CM,26-289,36.0,0,0,0,0,1.0,1.0,0,0,1.0,1.0,0.0,2.0,0.0,0.0,0,,,c5fbae8a
+ESP-La Liga,2324,2023-10-28 Barcelona-Real Madrid,Barcelona,Raphinha,11,BRA,"FW,MF",26-318,14.0,0,0,0,0,2.0,1.0,0,0,1.0,1.0,0.0,2.0,0.0,0.0,0,,,59b0e4f0
+ESP-La Liga,2324,2023-11-04 Real Sociedad-Barcelona,Barcelona,Raphinha,11,BRA,"FW,MF",26-325,22.0,0,0,0,0,1.0,0.0,0,0,1.0,1.0,0.0,0.0,1.0,1.0,0,,,a81185c4
+ESP-La Liga,2324,2023-11-12 Barcelona-Alavés,Barcelona,Raphinha,11,BRA,"FW,MF",26-333,28.0,0,0,0,0,1.0,0.0,0,0,0.0,0.0,0.0,1.0,0.0,0.0,0,,,3541e819
+ESP-La Liga,2324,2023-11-25 Rayo Vallecano-Barcelona,Barcelona,Raphinha,11,BRA,"FW,MF",26-346,16.0,0,0,0,0,1.0,0.0,0,0,1.0,1.0,0.0,0.0,0.0,0.0,0,,,01f34256
+ESP-La Liga,2324,2023-12-03 Barcelona-Atlético Madrid,Barcelona,Raphinha,11,BRA,FW,26-354,76.0,0,1,0,0,2.0,0.0,0,0,0.0,1.0,0.0,4.0,1.0,0.0,0,,,0012462a
+ESP-La Liga,2324,2023-12-10 Barcelona-Girona,Barcelona,Raphinha,11,BRA,FW,26-361,64.0,0,1,0,0,8.0,4.0,0,0,0.0,0.0,0.0,4.0,0.0,0.0,0,,,36e35f1b
+ESP-La Liga,2324,2023-12-16 Valencia-Barcelona,Barcelona,Raphinha,11,BRA,FW,27-002,90.0,0,1,0,0,4.0,3.0,0,0,0.0,1.0,0.0,6.0,1.0,0.0,0,,,ab58d4c0
+ESP-La Liga,2324,2023-12-20 Barcelona-Almería,Barcelona,Raphinha,11,BRA,FW,27-006,75.0,1,1,0,0,2.0,1.0,1,0,3.0,0.0,0.0,13.0,0.0,2.0,0,,,cb6ccdca
+ESP-La Liga,2324,2024-01-04 Las Palmas-Barcelona,Barcelona,Raphinha,11,BRA,FW,27-021,71.0,0,0,0,0,2.0,0.0,0,0,0.0,1.0,4.0,4.0,1.0,1.0,0,,,2181388a
+ESP-La Liga,2324,2024-02-11 Barcelona-Granada,Barcelona,Raphinha,11,BRA,"FW,MF",27-059,16.0,0,0,0,0,0.0,0.0,0,0,1.0,1.0,0.0,5.0,0.0,0.0,0,,,02934208
+ESP-La Liga,2324,2024-02-17 Celta Vigo-Barcelona,Barcelona,Raphinha,11,BRA,"FW,MF",27-065,33.0,0,0,0,0,2.0,1.0,0,0,0.0,1.0,0.0,2.0,1.0,1.0,0,,,16accf14
+ESP-La Liga,2324,2024-02-24 Barcelona-Getafe,Barcelona,Raphinha,11,BRA,FW,27-072,76.0,1,1,0,0,4.0,1.0,0,0,1.0,0.0,0.0,2.0,0.0,0.0,0,,,8f4e2ab7
+ESP-La Liga,2324,2024-03-03 Athletic Club-Barcelona,Barcelona,Raphinha,11,BRA,FW,27-080,75.0,0,0,0,0,0.0,0.0,0,0,0.0,2.0,0.0,2.0,0.0,0.0,0,,,8c7d46b8
+ESP-La Liga,2324,2024-03-08 Barcelona-Mallorca,Barcelona,Raphinha,11,BRA,CM,27-085,36.0,0,0,0,0,3.0,0.0,0,0,0.0,4.0,0.0,1.0,0.0,1.0,0,,,893d91cd
+ESP-La Liga,2324,2024-03-17 Atlético Madrid-Barcelona,Barcelona,Raphinha,11,BRA,FW,27-094,59.0,0,1,0,0,1.0,0.0,0,0,2.0,0.0,0.0,2.0,1.0,1.0,0,,,bccce279
+ESP-La Liga,2324,2024-03-30 Barcelona-Las Palmas,Barcelona,Raphinha,11,BRA,FW,27-107,90.0,1,0,0,0,5.0,1.0,0,0,1.0,1.0,2.0,6.0,1.0,2.0,0,,,0ba647fb
+ESP-La Liga,2324,2024-04-13 Cádiz-Barcelona,Barcelona,Raphinha,11,BRA,"FW,MF",27-121,11.0,0,0,0,0,0.0,0.0,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0,,,a4bd2f2a
+ESP-La Liga,2324,2024-04-21 Real Madrid-Barcelona,Barcelona,Raphinha,11,BRA,FW,27-129,64.0,0,1,0,0,1.0,0.0,0,0,1.0,1.0,0.0,5.0,0.0,1.0,0,,,9699d0ae
+ESP-La Liga,2324,2024-04-29 Barcelona-Valencia,Barcelona,Raphinha,11,BRA,FW,27-137,65.0,0,1,0,0,1.0,1.0,0,0,1.0,0.0,0.0,5.0,0.0,1.0,0,,,c5942116
+ESP-La Liga,2324,2024-05-04 Girona-Barcelona,Barcelona,Raphinha,11,BRA,"FW,MF",27-142,22.0,0,0,0,0,1.0,0.0,0,0,0.0,1.0,0.0,2.0,0.0,0.0,0,,,2857168f
+ESP-La Liga,2324,2024-05-13 Barcelona-Real Sociedad,Barcelona,Raphinha,11,BRA,FW,27-151,90.0,1,0,1,1,7.0,2.0,1,0,0.0,0.0,0.0,5.0,1.0,1.0,0,,,3d94f1a4
+ESP-La Liga,2324,2024-05-19 Barcelona-Rayo Vallecano,Barcelona,Raphinha,11,BRA,AM,27-157,61.0,0,0,0,0,1.0,1.0,1,0,1.0,1.0,0.0,1.0,0.0,0.0,0,,,a07daf85
+ESP-La Liga,2425,2024-08-17 Valencia-Barcelona,Barcelona,Raphinha,11,BRA,AM,27-247,90.0,0,0,0,0,2.0,1.0,0,0,0.0,2.0,0.0,6.0,1.0,0.0,0,,,6f0fac43
+ESP-La Liga,2425,2024-08-24 Barcelona-Athletic Club,Barcelona,Raphinha,11,BRA,AM,27-254,90.0,0,0,0,0,4.0,1.0,0,0,0.0,3.0,0.0,6.0,2.0,2.0,0,,,87bc9bba
+ESP-La Liga,2425,2024-08-27 Rayo Vallecano-Barcelona,Barcelona,Raphinha,11,BRA,AM,27-257,90.0,0,1,0,0,3.0,0.0,0,0,1.0,0.0,0.0,6.0,0.0,0.0,0,,,f8fc00c7
+ESP-La Liga,2425,2024-08-31 Barcelona-Valladolid,Barcelona,Raphinha,11,BRA,FW,27-261,90.0,3,1,0,0,6.0,5.0,0,0,0.0,0.0,0.0,11.0,0.0,0.0,0,,,3ed1b8ff
+ESP-La Liga,2425,2024-09-15 Girona-Barcelona,Barcelona,Raphinha,11,BRA,AM,27-276,90.0,0,0,0,0,1.0,0.0,0,0,0.0,2.0,0.0,10.0,1.0,0.0,0,,,f166ffc9
+ESP-La Liga,2425,2024-09-22 Villarreal-Barcelona,Barcelona,Raphinha,11,BRA,FW,27-283,90.0,2,0,0,0,6.0,5.0,0,0,0.0,1.0,0.0,4.0,1.0,0.0,0,,,79c38937
+ESP-La Liga,2425,2024-09-25 Barcelona-Getafe,Barcelona,Raphinha,11,BRA,AM,27-286,90.0,0,0,0,0,4.0,1.0,1,0,0.0,0.0,1.0,5.0,0.0,0.0,0,,,231f83bc
+ESP-La Liga,2425,2024-09-28 Osasuna-Barcelona,Barcelona,Raphinha,11,BRA,"FW,MF",27-289,32.0,0,0,0,0,1.0,0.0,0,0,0.0,0.0,0.0,3.0,0.0,0.0,0,,,d5c58cc9
+ESP-La Liga,2425,2024-10-06 Alavés-Barcelona,Barcelona,Raphinha,11,BRA,AM,27-297,90.0,0,2,0,0,3.0,1.0,0,0,0.0,0.0,0.0,4.0,1.0,0.0,0,,,ba5dd68e
+ESP-La Liga,2425,2024-10-20 Barcelona-Sevilla,Barcelona,Raphinha,11,BRA,AM,27-311,65.0,0,1,0,0,2.0,0.0,0,0,0.0,1.0,1.0,2.0,4.0,0.0,0,,,5f73bf47
+ESP-La Liga,2425,2024-10-26 Real Madrid-Barcelona,Barcelona,Raphinha,11,BRA,AM,27-317,90.0,1,1,0,0,3.0,1.0,0,0,0.0,3.0,0.0,2.0,0.0,0.0,0,,,e6bc2844
+ESP-La Liga,2425,2024-11-03 Barcelona-Espanyol,Barcelona,Raphinha,11,BRA,AM,27-325,84.0,1,0,0,0,1.0,1.0,0,0,0.0,3.0,0.0,8.0,1.0,1.0,0,,,90cf8629
+ESP-La Liga,2425,2024-11-10 Real Sociedad-Barcelona,Barcelona,Raphinha,11,BRA,AM,27-332,90.0,0,0,0,0,1.0,0.0,0,0,1.0,0.0,1.0,8.0,0.0,0.0,0,,,5f83ac85
+ESP-La Liga,2425,2024-11-23 Celta Vigo-Barcelona,Barcelona,Raphinha,11,BRA,AM,27-345,90.0,1,0,0,0,5.0,2.0,0,0,0.0,3.0,0.0,1.0,0.0,0.0,0,,,ffb1fa1d
+ESP-La Liga,2425,2024-11-30 Barcelona-Las Palmas,Barcelona,Raphinha,11,BRA,AM,27-352,90.0,1,0,0,0,5.0,3.0,0,0,1.0,2.0,1.0,5.0,0.0,2.0,0,,,00bca7c4
+ESP-La Liga,2425,2024-12-03 Mallorca-Barcelona,Barcelona,Raphinha,11,BRA,AM,27-355,86.0,2,0,1,1,4.0,4.0,0,0,1.0,0.0,0.0,4.0,1.0,0.0,0,,,fce1658d
+ESP-La Liga,2425,2024-12-07 Real Betis-Barcelona,Barcelona,Raphinha,11,BRA,FW,27-359,59.0,0,0,0,0,1.0,0.0,0,0,0.0,2.0,0.0,3.0,0.0,0.0,0,,,fb5d09d6
+ESP-La Liga,2425,2024-12-15 Barcelona-Leganés,Barcelona,Raphinha,11,BRA,AM,28-001,90.0,0,0,0,0,4.0,1.0,0,0,0.0,2.0,0.0,13.0,1.0,0.0,0,,,e7bdcc56
+ESP-La Liga,2425,2024-12-21 Barcelona-Atlético Madrid,Barcelona,Raphinha,11,BRA,AM,28-007,90.0,0,0,0,0,5.0,1.0,0,0,0.0,0.0,2.0,19.0,2.0,0.0,0,,,ac04a5d2
+ESP-La Liga,2425,2025-01-18 Getafe-Barcelona,Barcelona,Raphinha,11,BRA,AM,28-035,90.0,0,0,0,0,5.0,0.0,1,0,0.0,1.0,1.0,10.0,0.0,0.0,0,,,ac3f8e9a
+ESP-La Liga,2425,2025-01-26 Barcelona-Valencia,Barcelona,Raphinha,11,BRA,AM,28-043,59.0,1,0,0,0,3.0,1.0,0,0,1.0,0.0,,6.0,2.0,0.0,0,,,77dda45d
+ESP-La Liga,2425,2025-02-02 Barcelona-Alavés,Barcelona,Raphinha,11,BRA,FW,28-050,66.0,0,0,0,0,1.0,0.0,1,0,0.0,1.0,0.0,8.0,0.0,0.0,0,,,5dd33e2b
+ESP-La Liga,2425,2025-02-09 Sevilla-Barcelona,Barcelona,Raphinha,11,BRA,AM,28-057,90.0,1,0,0,0,2.0,2.0,0,0,0.0,0.0,0.0,7.0,1.0,0.0,0,,,57bc3e19
+ESP-La Liga,2425,2025-02-17 Barcelona-Rayo Vallecano,Barcelona,Raphinha,11,BRA,AM,28-065,90.0,0,0,0,0,6.0,3.0,0,0,2.0,0.0,0.0,4.0,0.0,0.0,0,,,b299fca9
+ESP-La Liga,2425,2025-02-22 Las Palmas-Barcelona,Barcelona,Raphinha,11,BRA,AM,28-070,89.0,0,1,0,0,3.0,1.0,0,0,0.0,1.0,0.0,3.0,2.0,0.0,0,,,6b455e82
+ESP-La Liga,2425,2025-03-02 Barcelona-Real Sociedad,Barcelona,Raphinha,11,BRA,LW,28-078,58.0,0,0,0,0,2.0,0.0,0,0,0.0,0.0,0.0,8.0,0.0,0.0,0,,,0b2c987f
+ESP-La Liga,2425,2025-03-16 Atlético Madrid-Barcelona,Barcelona,Raphinha,11,BRA,AM,28-092,90.0,0,1,0,0,1.0,0.0,0,0,0.0,1.0,0.0,5.0,0.0,0.0,0,,,8ddf3820
+ESP-La Liga,2425,2025-04-05 Barcelona-Real Betis,Barcelona,Raphinha,11,BRA,"FW,MF",28-112,34.0,0,0,0,0,3.0,1.0,0,0,0.0,1.0,0.0,3.0,0.0,1.0,0,,,86447b37
+ESP-La Liga,2425,2025-04-12 Leganés-Barcelona,Barcelona,Raphinha,11,BRA,AM,28-119,90.0,0,0,0,0,2.0,1.0,0,0,0.0,0.0,1.0,8.0,1.0,1.0,0,,,5160bd9d
+ESP-La Liga,2425,2025-04-19 Barcelona-Celta Vigo,Barcelona,Raphinha,11,BRA,FW,28-126,90.0,2,1,1,1,7.0,3.0,1,0,1.0,4.0,0.0,6.0,0.0,0.0,0,,,ac6535dc
+ESP-La Liga,2425,2025-04-22 Barcelona-Mallorca,Barcelona,Raphinha,11,BRA,"FW,MF",28-129,29.0,0,0,0,0,1.0,0.0,0,0,0.0,1.0,0.0,4.0,0.0,0.0,0,,,a71ce7d1
+ESP-La Liga,2425,2025-05-03 Valladolid-Barcelona,Barcelona,Raphinha,11,BRA,"FW,MF",28-140,45.0,1,0,0,0,4.0,1.0,0,0,1.0,1.0,0.0,4.0,0.0,0.0,0,,,af94853a
+ESP-La Liga,2425,2025-05-11 Barcelona-Real Madrid,Barcelona,Raphinha,11,BRA,AM,28-148,90.0,2,0,0,0,6.0,2.0,0,0,1.0,0.0,1.0,8.0,0.0,0.0,0,,,f1804d9c
+ESP-La Liga,2425,2025-05-15 Espanyol-Barcelona,Barcelona,Raphinha,11,BRA,AM,28-152,90.0,0,0,0,0,1.0,1.0,0,0,0.0,0.0,0.0,2.0,0.0,2.0,0,,,45f486b1
+ESP-La Liga,2425,2025-05-18 Barcelona-Villarreal,Barcelona,Raphinha,11,BRA,AM,28-155,90.0,0,0,0,0,5.0,0.0,0,0,1.0,2.0,1.0,6.0,2.0,0.0,0,,,db2637b7
+ESP-La Liga,2425,2025-05-25 Athletic Club-Barcelona,Barcelona,Raphinha,11,BRA,AM,28-162,63.0,0,0,0,0,1.0,0.0,0,0,0.0,0.0,0.0,4.0,0.0,1.0,0,,,20bdd334
+ESP-La Liga,2526,2025-08-16 Mallorca-Barcelona,Barcelona,Raphinha,11,BRA,AM,28-245,76.0,1,0,0,0,3.0,1.0,1,0,1.0,1.0,0.0,1.0,0.0,0.0,0,,,64fa5074
+ESP-La Liga,2526,2025-08-23 Levante-Barcelona,Barcelona,Raphinha,11,BRA,AM,28-252,90.0,0,1,0,0,4.0,0.0,0,0,1.0,0.0,0.0,8.0,0.0,1.0,0,,,28628853
+ESP-La Liga,2526,2025-08-31 Rayo Vallecano-Barcelona,Barcelona,Raphinha,11,BRA,AM,28-260,61.0,0,0,0,0,1.0,0.0,0,0,0.0,0.0,0.0,2.0,0.0,0.0,0,,,38c8e28a
+ESP-La Liga,2526,2025-09-14 Barcelona-Valencia,Barcelona,Raphinha,11,BRA,"FW,MF",28-274,45.0,2,0,0,0,4.0,2.0,0,0,0.0,0.0,0.0,1.0,0.0,0.0,0,,,2ed529d8
+ESP-La Liga,2526,2025-09-21 Barcelona-Getafe,Barcelona,Raphinha,11,BRA,FW,28-281,45.0,0,1,0,0,1.0,0.0,1,0,1.0,0.0,0.0,1.0,0.0,0.0,0,,,0c64b4c3
+ESP-La Liga,2526,2025-09-25 Oviedo-Barcelona,Barcelona,Raphinha,11,BRA,AM,28-285,64.0,0,0,0,0,3.0,1.0,0,0,0.0,1.0,0.0,3.0,0.0,0.0,0,,,fa8efe81
+ESP-La Liga,2526,2025-11-22 Barcelona-Athletic Club,Barcelona,Raphinha,11,BRA,"FW,MF",28-343,10.0,0,0,0,0,1.0,0.0,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0,,,4dfa8af6
+ESP-La Liga,2526,2025-11-29 Barcelona-Alavés,Barcelona,Raphinha,11,BRA,AM,28-350,59.0,0,1,0,0,3.0,1.0,0,0,0.0,1.0,0.0,2.0,0.0,0.0,0,,,29e7e630
+ESP-La Liga,2526,2025-12-02 Barcelona-Atlético Madrid,Barcelona,Raphinha,11,BRA,AM,28-353,73.0,1,0,0,0,4.0,1.0,0,0,0.0,1.0,0.0,2.0,1.0,0.0,0,,,d2ff2a0d
+ESP-La Liga,2526,2025-12-13 Barcelona-Osasuna,Barcelona,Raphinha,11,BRA,AM,28-364,87.0,2,0,0,0,7.0,2.0,0,0,1.0,0.0,1.0,4.0,0.0,0.0,0,,,dd618b82
+ESP-La Liga,2526,2025-12-21 Villarreal-Barcelona,Barcelona,Raphinha,11,BRA,AM,29-007,90.0,1,0,1,1,4.0,1.0,0,0,2.0,3.0,0.0,6.0,0.0,0.0,0,,,2b07e944
+ESP-La Liga,2526,2026-01-03 Espanyol-Barcelona,Barcelona,Raphinha,11,BRA,AM,29-020,63.0,0,0,0,0,1.0,0.0,0,0,1.0,0.0,0.0,3.0,0.0,0.0,0,,,905c7a29
+ESP-La Liga,2526,2026-01-25 Barcelona-Oviedo,Barcelona,Raphinha,11,BRA,AM,29-042,59.0,1,0,0,0,2.0,2.0,0,0,0.0,0.0,0.0,7.0,0.0,0.0,0,,,819fe48c
+ESP-La Liga,2526,2026-01-31 Elche-Barcelona,Barcelona,Raphinha,11,BRA,FW,29-048,45.0,0,0,0,0,2.0,0.0,0,0,0.0,0.0,0.0,3.0,0.0,1.0,0,,,a73e6fc2
+ESP-La Liga,2526,2026-02-16 Girona-Barcelona,Barcelona,Raphinha,11,BRA,FW,29-064,62.0,0,0,0,0,4.0,0.0,0,0,0.0,0.0,0.0,2.0,0.0,1.0,0,,,391b385c
+ESP-La Liga,2526,2026-02-22 Barcelona-Levante,Barcelona,Raphinha,11,BRA,AM,29-070,90.0,0,0,0,0,5.0,2.0,0,0,0.0,1.0,1.0,10.0,0.0,0.0,0,,,619f8a5a
+ESP-La Liga,2526,2026-02-28 Barcelona-Villarreal,Barcelona,Raphinha,11,BRA,FW,29-076,72.0,0,0,0,0,1.0,1.0,1,0,1.0,1.0,0.0,1.0,1.0,1.0,0,,,66717e3c
+ESP-La Liga,2526,2026-03-07 Athletic Club-Barcelona,Barcelona,Raphinha,11,BRA,"FW,MF",29-083,29.0,0,0,0,0,0.0,0.0,0,0,1.0,0.0,0.0,0.0,0.0,0.0,0,,,89db00ad
+ESP-La Liga,2526,2026-03-15 Barcelona-Sevilla,Barcelona,Raphinha,11,BRA,FW,29-091,81.0,3,0,2,2,3.0,3.0,0,0,0.0,0.0,0.0,5.0,1.0,1.0,0,,,4ed77d62
+ESP-La Liga,2526,2026-03-22 Barcelona-Rayo Vallecano,Barcelona,Raphinha,11,BRA,AM,29-098,90.0,0,0,0,0,5.0,2.0,1,0,1.0,0.0,0.0,6.0,2.0,0.0,0,,,ce2526b2
+ESP-La Liga,2526,2026-05-10 Barcelona-Real Madrid,Barcelona,Raphinha,11,BRA,"FW,MF",29-147,27.0,0,0,0,0,2.0,1.0,1,0,0.0,0.0,1.0,1.0,1.0,1.0,0,,,3019c4d3
+ESP-La Liga,2526,2026-05-17 Barcelona-Real Betis,Barcelona,Raphinha,11,BRA,FW,29-154,62.0,2,0,0,0,5.0,4.0,0,0,0.0,1.0,1.0,4.0,0.0,0.0,0,,,4c979ba0
+ESP-La Liga,2627,2026-08-23 Elche-Barcelona,Barcelona,Raphinha,11,BRA,FW,29-252,79.0,2,1,1,1,3.0,3.0,0,0,0.0,1.0,1.0,2.0,0.0,0.0,0,,,00d43aed
+ESP-La Liga,2627,2026-08-27 Barcelona-Athletic Club,Barcelona,Raphinha,11,BRA,FW,29-256,62.0,1,0,0,0,3.0,1.0,0,0,3.0,0.0,1.0,4.0,0.0,0.0,0,,,cbb088c3
+ESP-La Liga,2627,2026-08-31 Barcelona-Rayo Vallecano,Barcelona,Raphinha,11,BRA,FW,29-260,85.0,2,0,0,0,4.0,3.0,0,0,0.0,0.0,1.0,4.0,0.0,0.0,0,,,d5facc1a
+ESP-La Liga,2627,2026-09-06 Valencia-Barcelona,Barcelona,Raphinha,11,BRA,FW,29-266,90.0,1,0,0,0,3.0,1.0,0,0,0.0,2.0,1.0,1.0,0.0,0.0,0,,,3edc91ee
+ESP-La Liga,2627,2026-09-13 Levante-Barcelona,Barcelona,Raphinha,11,BRA,FW,29-273,90.0,0,2,0,0,2.0,1.0,0,0,0.0,0.0,1.0,1.0,1.0,0.0,0,,,96bc0b27
+ESP-La Liga,2627,2026-09-16 Barcelona-Racing Sant,Barcelona,Raphinha,11,BRA,FW,29-276,68.0,3,0,2,2,6.0,4.0,0,0,0.0,1.0,0.0,2.0,0.0,0.0,0,,,b162601b
+ESP-La Liga,2627,2026-09-19 Sevilla-Barcelona,Barcelona,Raphinha,11,BRA,FW,29-279,76.0,3,0,0,0,4.0,3.0,0,0,0.0,1.0,0.0,1.0,1.0,0.0,0,,,13facb77
+ESP-La Liga,2627,2026-10-17 Real Betis-Barcelona,Barcelona,Raphinha,11,BRA,"FW,MF",29-307,21.0,0,0,0,0,1.0,0.0,0,0,0.0,0.0,0.0,2.0,0.0,0.0,0,,,44e65664
+ESP-La Liga,2627,2026-10-25 Barcelona-Real Madrid,Barcelona,Raphinha,11,BRA,FW,29-315,85.0,1,0,0,0,6.0,1.0,0,0,0.0,0.0,1.0,2.0,0.0,0.0,0,,,3602861a
+ESP-La Liga,2627,2026-10-31 Barcelona-Alavés,Barcelona,Raphinha,11,BRA,FW,29-321,61.0,2,0,0,0,3.0,2.0,0,0,1.0,0.0,0.0,3.0,0.0,0.0,0,,,6342e9de
+ESP-La Liga,2627,2026-11-08 Atlético Madrid-Barcelona,Barcelona,Raphinha,11,BRA,FW,29-329,90.0,0,0,0,0,3.0,0.0,0,0,1.0,1.0,0.0,3.0,0.0,0.0,0,,,388f046f
+ESP-La Liga,2627,2026-11-22 Barcelona-Villarreal,Barcelona,Raphinha,11,BRA,FW,29-343,90.0,0,0,0,0,1.0,0.0,1,0,3.0,2.0,0.0,8.0,0.0,1.0,0,,,2b97aa0f
+ESP-La Liga,2627,2026-11-29 Dep. A Coruña-Barcelona,Barcelona,Raphinha,11,BRA,FW,29-350,90.0,3,0,0,0,7.0,4.0,0,0,0.0,1.0,0.0,6.0,0.0,0.0,0,,,49ca61a7
+ESP-La Liga,2627,2026-12-02 Barcelona-Atlético Madrid,Barcelona,Raphinha,11,BRA,FW,29-353,90.0,1,0,1,1,2.0,2.0,0,0,1.0,0.0,1.0,3.0,0.0,0.0,0,,,89477960
+ESP-La Liga,2627,2026-12-05 Barcelona-Celta Vigo,Barcelona,Raphinha,11,BRA,"FW,MF",29-356,35.0,2,0,0,0,3.0,2.0,0,0,0.0,1.0,0.0,1.0,0.0,0.0,0,,,29ee2a6e
+ESP-La Liga,2627,2026-12-12 Málaga-Barcelona,Barcelona,Raphinha,11,BRA,FW,29-363,73.0,1,1,1,1,2.0,1.0,0,0,1.0,1.0,1.0,1.0,0.0,0.0,0,,,88a2c6f5
+ESP-La Liga,2627,2026-12-19 Barcelona-Real Sociedad,Barcelona,Raphinha,11,BRA,FW,30-005,71.0,2,1,0,0,4.0,2.0,0,0,0.0,3.0,0.0,1.0,0.0,0.0,0,,,05d42149
